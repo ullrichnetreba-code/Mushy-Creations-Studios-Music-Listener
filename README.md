@@ -1,8 +1,4 @@
-# Mushy Creations Studios Music Listener
+# Mushy Creations Studios Music Listener 2.0.0 desktop build candidate
+Copyright 2026 Ullrich Netreba. See LICENSE.txt.
 
-A lightweight, fully offline, high-quality music player.
-
-Developed by Ullrich Netreba.
-
-Copyright © 2026 Ullrich Netreba.
-All rights reserved.
+Windows Tauri 2 source package, not a compiled installer. Upload the contents (including .github) to a dedicated private GitHub repository. Run Actions > Build Windows music listener > Run workflow. Download the build artifact after a successful run. The installer includes an offline WebView2 installer. The app uses its own WebView2 window, not Chrome. Existing Chrome IndexedDB music and preferences are not automatically migrated; re-import original music files. Installer is unsigned unless signing is configured. Build and live playback are not verified. Local build requires Rust, MSVC, Node and Tauri CLI; run `npm install -g @tauri-apps/cli@2` then `tauri build` from this folder.

@@ -1,0 +1,10 @@
+Mushy Creations Studios Music Player - Proprietary Software License
+Copyright (c) 2026 Ullrich Netreba. All rights reserved to the extent applicable law permits.
+
+Permission is granted to recipients to download, install, and use this software for personal music playback on their own devices, and to make private backup copies. No fee is charged for this version.
+
+Except as permitted by applicable law or by prior written permission from Ullrich Netreba, recipients may not redistribute, sell, publicly host, sublicense, or distribute modified copies of the software, or remove its copyright and license notices. Separate written permission may authorize testers or contributors to modify and share builds.
+
+This license covers only the software and its original materials to the extent rights are held by the licensor. It does not grant rights to imported music, third-party materials, or trademarks. Users are responsible for obtaining any permissions required for their audio files and use.
+
+To the extent permitted by law, the software is provided as is, without warranties, and the licensor is not liable for losses arising from its use. Nothing in this license excludes, restricts, or modifies any rights, guarantees, or remedies that cannot lawfully be excluded, including under the Australian Consumer Law where applicable.
